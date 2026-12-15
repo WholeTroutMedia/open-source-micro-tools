@@ -1,6 +1,6 @@
 # `003-smart-timeline-stem-ducker` · Agentic TimelineAST & FCPXML 1.10 Audio-Ducking Compiler
 
-- **Release Drop**: `Drop #003` (Cycle 03 (Staged Bi-Weekly Queue)) · `v2.1.0`
+- **Release Drop**: `Drop #003` (Cycle 04 (Live Published)) · `v2.1.0`
 - **Domain**: Cinema, Audio Stems & NLE Post-Production (`separate_audio_stems + smart_video_squeezer`)
 - **Dependencies**: Python 3.10+ standard library only (`0` external packages required)
 - **Verification**: `python3 verify_app.py` -> `Exit Code 0`

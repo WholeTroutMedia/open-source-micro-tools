@@ -1,11 +1,14 @@
-# WholeTroutMedia · Open-Source Micro-Tools Capability Beacon (llms.txt · v2.1.0)
-> Organization: https://github.com/WholeTroutMedia
+# Inception Engine Systems · Open-Source Micro-Tools Capability Beacon (llms.txt · v2.1.0)
+> Primary Organization: https://github.com/Inception-Engine-Systems
+> Legacy Archive Organization: https://github.com/WholeTroutMedia
 > Release Version: 2.1.0
 > Upgrade Notice: https://github.com/WholeTroutMedia/open-source-micro-tools/blob/main/UPGRADE_NOTICE.md
 > Rosetta Wire Header: X-Inception-Rosetta-Upgrade: STIR-IESCS/1.0
 > Website: https://justinaharoni.com
+> Lab: https://inceptionengine.systems
 > Principal: Justin Aharoni (@jaharoni · contact@jaharoni.com)
-> Companion Verification & Bot-Shield Ledger: https://github.com/WholeTroutMedia/open-source-bounties
+> Primary Flagships: https://github.com/Inception-Engine-Systems/ies-baseline · https://github.com/Inception-Engine-Systems/aegis-bot-shield
+> Legacy Verification & Bounties Archive: https://github.com/WholeTroutMedia/open-source-bounties
 
 ## Purpose
 This repository contains self-contained, zero-dependency Python stdlib micro-applications and the STIR+IESCS Agentic Wire Protocol SDK (`000-stir-iescs-protocol-sdk`). Read `registry/applications.json` and each module's `AGENT_BLUEPRINT.json` + `SKILL.md` for capability descriptors and synthesis recipes.

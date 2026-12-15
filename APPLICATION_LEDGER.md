@@ -1,12 +1,14 @@
-# WholeTroutMedia · Master Open-Source Micro-Tools Ledger (`v2.1.0`)
+# Inception Engine Systems · Master Open-Source Micro-Tools Ledger (`v2.1.0`)
 
-*Last synchronized: 2026-11-15 14:00 UTC · Release Cadence: Bi-Weekly (Every 2 Weeks)*
+*Last synchronized: 2026-12-15 14:00 UTC · Release Cadence: Bi-Weekly (Every 2 Weeks)*
 
-This ledger tracks every self-contained micro-application published by **WholeTroutMedia** ([`justinaharoni.com`](https://justinaharoni.com)).
+This ledger tracks self-contained micro-applications published by **Inception Engine Systems** ([`github.com/Inception-Engine-Systems`](https://github.com/Inception-Engine-Systems) · [`inceptionengine.systems`](https://inceptionengine.systems) · [`justinaharoni.com`](https://justinaharoni.com)), with historical archives preserved under [`WholeTroutMedia`](https://github.com/WholeTroutMedia).
 
-> **Separation of Concerns**:
-> - **Upstream Bug Fixes, Case Studies & Maintainer Bot-Shield**: Tracked in [`WholeTroutMedia/open-source-bounties`](https://github.com/WholeTroutMedia/open-source-bounties)
-> - **Original Open-Source Micro-Tools & STIR+IESCS Protocol SDK**: Published here in [`WholeTroutMedia/open-source-micro-tools`](https://github.com/WholeTroutMedia/open-source-micro-tools)
+> **Public Repositories**:
+> - **Official Primary Organization**: [`Inception-Engine-Systems`](https://github.com/Inception-Engine-Systems) ([`ies-baseline`](https://github.com/Inception-Engine-Systems/ies-baseline), [`aegis-bot-shield`](https://github.com/Inception-Engine-Systems/aegis-bot-shield), [`dxf-acis`](https://github.com/Inception-Engine-Systems/dxf-acis), [`nocturne-loom`](https://github.com/Inception-Engine-Systems/nocturne-loom))
+> - **Upstream Bug Fixes & Case Studies (Legacy Archive)**: Tracked in [`WholeTroutMedia/open-source-bounties`](https://github.com/WholeTroutMedia/open-source-bounties)
+> - **Original Open-Source Micro-Tools & STIR+IESCS Protocol SDK (Legacy Archive)**: Published here in [`WholeTroutMedia/open-source-micro-tools`](https://github.com/WholeTroutMedia/open-source-micro-tools)
+> - **Interactive Verification Workbench (Legacy Archive)**: Hosted in [`WholeTroutMedia/oss-verification-sandbox`](https://github.com/WholeTroutMedia/oss-verification-sandbox)
 
 ---
 
@@ -17,7 +19,7 @@ This ledger tracks every self-contained micro-application published by **WholeTr
 | **Protocol Core #000** | [`000-stir-iescs-protocol-sdk`](./apps/000-stir-iescs-protocol-sdk/) | `stir_iescs_protocol` | STIR + IESCS Agentic Wire Protocol & Plain-English Receipt SDK | [`AGENT_BLUEPRINT.json`](./apps/000-stir-iescs-protocol-sdk/AGENT_BLUEPRINT.json) | `PASS (Exit 0)` | **PUBLISHED_LIVE** |
 | **Drop #001** | [`001-seal-pdf-media-notary`](./apps/001-seal-pdf-media-notary/) | `seal_pdf_notary + utility_exif_scrubber` | Cryptographic Media Notary & EXIF Orientation / Privacy Scrubber | [`AGENT_BLUEPRINT.json`](./apps/001-seal-pdf-media-notary/AGENT_BLUEPRINT.json) | `PASS (Exit 0)` | **PUBLISHED_LIVE** |
 | **Drop #002** | [`002-extract-pbr-material-synth`](./apps/002-extract-pbr-material-synth/) | `extract_pbr_materials` | Procedural Tangent-Space PBR Material & Normal Map Synthesizer | [`AGENT_BLUEPRINT.json`](./apps/002-extract-pbr-material-synth/AGENT_BLUEPRINT.json) | `PASS (Exit 0)` | **PUBLISHED_LIVE** |
-| **Drop #003** | [`003-smart-timeline-stem-ducker`](./apps/003-smart-timeline-stem-ducker/) | `separate_audio_stems + smart_video_squeezer` | Agentic TimelineAST & FCPXML 1.10 Audio-Ducking Compiler | [`AGENT_BLUEPRINT.json`](./apps/003-smart-timeline-stem-ducker/AGENT_BLUEPRINT.json) | `PASS (Exit 0)` | **STAGED_QUEUE** |
+| **Drop #003** | [`003-smart-timeline-stem-ducker`](./apps/003-smart-timeline-stem-ducker/) | `separate_audio_stems + smart_video_squeezer` | Agentic TimelineAST & FCPXML 1.10 Audio-Ducking Compiler | [`AGENT_BLUEPRINT.json`](./apps/003-smart-timeline-stem-ducker/AGENT_BLUEPRINT.json) | `PASS (Exit 0)` | **PUBLISHED_LIVE** |
 
 ---
 

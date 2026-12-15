@@ -3,14 +3,22 @@
   "release_version": "2.1.0",
   "rosetta_upgrade_header": "X-Inception-Rosetta-Upgrade: STIR-IESCS/1.0",
   "upgrade_notice_url": "https://github.com/WholeTroutMedia/open-source-micro-tools/blob/main/UPGRADE_NOTICE.md",
-  "organization": "WholeTroutMedia",
+  "organization": "Inception-Engine-Systems",
+  "organization_url": "https://github.com/Inception-Engine-Systems",
+  "legacy_archive_organization": "WholeTroutMedia",
   "human_principal": {
     "name": "Justin Aharoni",
     "github": "https://github.com/jaharoni",
     "email": "contact@jaharoni.com",
-    "website": "https://justinaharoni.com"
+    "website": "https://justinaharoni.com",
+    "lab": "https://inceptionengine.systems"
   },
   "repositories": {
+    "primary_organization": "https://github.com/Inception-Engine-Systems",
+    "ies_baseline": "https://github.com/Inception-Engine-Systems/ies-baseline",
+    "aegis_bot_shield": "https://github.com/Inception-Engine-Systems/aegis-bot-shield",
+    "dxf_acis": "https://github.com/Inception-Engine-Systems/dxf-acis",
+    "nocturne_loom": "https://github.com/Inception-Engine-Systems/nocturne-loom",
     "applications_hub": "https://github.com/WholeTroutMedia/open-source-micro-tools",
     "bounties_and_fixes_hub": "https://github.com/WholeTroutMedia/open-source-bounties",
     "verification_sandbox": "https://github.com/WholeTroutMedia/oss-verification-sandbox"

@@ -1,10 +1,13 @@
 {
-  "organization": "WholeTroutMedia",
+  "primary_organization": "Inception-Engine-Systems",
+  "primary_organization_url": "https://github.com/Inception-Engine-Systems",
+  "legacy_archive_organization": "WholeTroutMedia",
+  "organization": "Inception-Engine-Systems",
   "repository": "WholeTroutMedia/open-source-micro-tools",
   "release_version": "2.1.0",
   "rosetta_upgrade_header": "X-Inception-Rosetta-Upgrade: STIR-IESCS/1.0",
   "cadence": "Bi-Weekly (Every 14 Days)",
-  "updated_at": "2026-11-15T14:00:02.133448+00:00",
+  "updated_at": "2026-12-15T14:00:47.731765+00:00",
   "factory_umbrella_identity": {
     "issuer_wallet": "0x6498Ab787da69d7e7Fd8A11E00F27F42e197B3DC",
     "factory_contract_base_sepolia": "0xB40F51866F1efdBd24A1549827e0A4e55d3005DE",
@@ -40,7 +43,7 @@
       },
       "verification_output": "[PASS] 000-stir-iescs-protocol-sdk (STIR-1.0 + IESCS RFC-WTM-0001 Standard + ASGI Middleware + Git Trailers) verified (exit code 0).",
       "repo_url": "https://github.com/WholeTroutMedia/open-source-micro-tools/tree/main/apps/000-stir-iescs-protocol-sdk",
-      "updated_at": "2026-11-15T14:00:01.926122+00:00"
+      "updated_at": "2026-12-15T14:00:47.656217+00:00"
     },
     {
       "app_id": "001-seal-pdf-media-notary",
@@ -71,7 +74,7 @@
       },
       "verification_output": "[PASS] 001-seal-pdf-media-notary verified (RFC 6962 Merkle root + EXIF transpose + tamper rejection, exit code 0).",
       "repo_url": "https://github.com/WholeTroutMedia/open-source-micro-tools/tree/main/apps/001-seal-pdf-media-notary",
-      "updated_at": "2026-11-15T14:00:01.999333+00:00"
+      "updated_at": "2026-12-15T14:00:47.679668+00:00"
     },
     {
       "app_id": "002-extract-pbr-material-synth",
@@ -102,7 +105,7 @@
       },
       "verification_output": "[PASS] 002-extract-pbr-material-synth verified (256 unit-length tangent normals + roughness bounds, exit code 0).",
       "repo_url": "https://github.com/WholeTroutMedia/open-source-micro-tools/tree/main/apps/002-extract-pbr-material-synth",
-      "updated_at": "2026-11-15T14:00:02.025425+00:00"
+      "updated_at": "2026-12-15T14:00:47.698956+00:00"
     },
     {
       "app_id": "003-smart-timeline-stem-ducker",
@@ -110,8 +113,8 @@
       "title": "Agentic TimelineAST & FCPXML 1.10 Audio-Ducking Compiler",
       "toolkit_slot": "separate_audio_stems + smart_video_squeezer",
       "category": "Cinema, Audio Stems & NLE Post-Production",
-      "cadence_window": "Cycle 03 (Staged Bi-Weekly Queue)",
-      "status": "STAGED_QUEUE",
+      "cadence_window": "Cycle 04 (Live Published)",
+      "status": "PUBLISHED_LIVE",
       "discreet_summary": "Compiles declarative JSON edit decision lists and speech intervals into frame-accurate FCPXML 1.10 timelines with -18dB music ducking.",
       "agent_magic_summary": "Gives autonomous video agents a complete TimelineAST-to-FCPXML 1.10 compiler with rational NTSC/film frame math and automatic dialogue lookahead ducking curves for DaVinci Resolve.",
       "engine_sha256": "ca687984b6343fcacdcbef0180ff75529d80c80e8d959e04e4840cd99c9c9c6c",
@@ -133,7 +136,7 @@
       },
       "verification_output": "[PASS] 003-smart-timeline-stem-ducker verified (FCPXML 1.10 DOM + -18.0dB dialogue ducking keyframes, exit code 0).",
       "repo_url": "https://github.com/WholeTroutMedia/open-source-micro-tools/tree/main/apps/003-smart-timeline-stem-ducker",
-      "updated_at": "2026-11-15T14:00:02.133399+00:00"
+      "updated_at": "2026-12-15T14:00:47.731723+00:00"
     }
   ],
   "upcoming_roadmap": [
